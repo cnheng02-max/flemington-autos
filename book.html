@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book your car in | Flemington Autos, Lidcombe</title>
+<meta name="description" content="Request a booking at Flemington Autos, 137 Delhi St, Lidcombe.">
+<!-- Draft: remove this line when the site goes live -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html">Flemington Autos</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#services">Service</a>
+      <a href="index.html#visit">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+61297645000"><i class="ti ti-phone" aria-hidden="true"></i>(02) 9764 5000</a>
+  </div>
+</header>
+
+<main class="book">
+  <div class="in">
+    <div>
+      <h1>Book your car in</h1>
+      <p>Four quick steps. The workshop then confirms a time with you.</p>
+      <div class="panel">
+        <ol class="steps" id="steps"><li>Vehicle</li><li>Service</li><li>Day</li><li>Contact</li></ol>
+        <form id="form" novalidate>
+          <fieldset><legend tabindex="-1">Your vehicle</legend><div class="f">
+            <label for="make">Make and model<input id="make" name="make" required placeholder="Toyota HiAce"></label>
+            <label for="year">Year, if you know it<input id="year" name="year" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="2014"></label>
+            <label class="full" for="rego">Number plate, if it has one<input id="rego" name="rego" maxlength="10" autocapitalize="characters"></label>
+          </div></fieldset>
+          <fieldset hidden><legend tabindex="-1">What do you need?</legend><div class="pick">
+          <label><input type="radio" name="service" value="pink" required> Pink slips (safety checks)</label>
+          <label><input type="radio" name="service" value="blue" required> Blue slips (AUVIS)</label>
+          <label><input type="radio" name="service" value="service" required> Regular servicing</label>
+          <label><input type="radio" name="service" value="repair" required> Mechanical repairs</label>
+          <label><input type="radio" name="service" value="aircon" required> Air conditioning</label>
+          <label><input type="radio" name="service" value="tyres" required> Tyre repair and replacement</label>
+          <label><input type="radio" name="service" value="lpg" required> LPG inspections</label>
+          <label><input type="radio" name="service" value="bike" required> Motorbike rego inspections</label>
+          <label><input type="radio" name="service" value="van" required> Van, ute and 4WD servicing</label>
+          <label><input type="radio" name="service" value="unsure" required> Not sure, please advise</label>
+          </div><label class="full" for="notes" style="margin-top:18px">Anything we should know?<textarea id="notes" name="notes" rows="3"></textarea></label></fieldset>
+          <fieldset hidden><legend tabindex="-1">When suits you?</legend><div class="f">
+            <label for="day">Preferred day<input id="day" name="day" type="date" required></label>
+            <label for="time">Drop-off<select id="time" name="time"><option>Morning</option><option>Afternoon</option><option>Any time</option></select></label>
+          </div><p class="note">Open Monday to Saturday. This is a request until the workshop confirms it.</p></fieldset>
+          <fieldset hidden><legend tabindex="-1">How do we reach you?</legend><div class="f">
+            <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+            <label for="phone">Mobile number<input id="phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9 +\(\)\-]{8,}" title="Enter a phone number with at least 8 digits" required></label>
+          </div><p class="note">We use these details to arrange your booking. <a href="privacy.html" target="_blank" rel="noopener">How we handle them</a> (opens a new tab).</p></fieldset>
+          <div class="ctl"><button class="btn line" type="button" id="back">Back</button><button class="btn" id="next">Next</button></div>
+        </form>
+        <div id="done" hidden>
+          <h2 tabindex="-1">Check your request</h2>
+          <p style="margin:12px 0 20px"><strong>This draft form isn’t connected yet, so nothing has been sent.</strong> Please call (02) 9764 5000 to book.</p>
+          <dl class="sum" id="sum"></dl>
+          <div class="ctl"><button class="btn line" type="button" id="edit">Change details</button><a class="btn" href="tel:+61297645000">Call to book</a></div>
+        </div>
+      </div>
+    </div>
+    <aside class="side">
+      <h2>Rather talk to someone?</h2>
+      <p>Call for anything urgent or if you need a slip today.</p>
+      <p><a class="btn" href="tel:+61297645000"><i class="ti ti-phone" aria-hidden="true"></i>(02) 9764 5000</a></p>
+      <p>Monday to Friday, 8am to 5pm<br>Saturday, 8am to 4pm</p>
+      <p>137 Delhi St, Lidcombe NSW 2141<br><a href="https://maps.app.goo.gl/JjGTD5hAsGLa996D8">Get directions</a></p>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 Flemington Autos, 137 Delhi St, Lidcombe NSW 2141</span>
+    <span>Motor dealer licence MD 17222</span>
+    <span><a href="privacy.html">Privacy</a> and <a href="privacy.html#cookies">cookies</a></span>
+    <span>Draft for the owner to review</span>
+  </div>
+</footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id), form = $('form'), sets = [...form.querySelectorAll('fieldset')], marks = [...$('steps').children];
+  let at = 0;
+  const show = (n, focus) => {
+    at = n;
+    sets.forEach((s, i) => s.hidden = i !== n);
+    marks.forEach((m, i) => { m.classList.toggle('on', i <= n); i === n ? m.setAttribute('aria-current', 'step') : m.removeAttribute('aria-current'); });
+    $('back').style.visibility = n ? '' : 'hidden';
+    $('next').textContent = n === sets.length - 1 ? 'Review request' : 'Next';
+    if (focus) sets[n].querySelector('legend').focus();
+  };
+  const t = new Date(); t.setDate(t.getDate() + 1);
+  $('day').min = [t.getFullYear(), String(t.getMonth() + 1).padStart(2, '0'), String(t.getDate()).padStart(2, '0')].join('-');
+  const checkDay = () => {
+    const [y, m, d] = $('day').value.split('-').map(Number);
+    $('day').setCustomValidity($('day').value && new Date(y, m - 1, d).getDay() === 0 ? 'We’re closed on Sundays. Please pick another day.' : '');
+  };
+  $('day').addEventListener('input', checkDay);
+  const want = new URLSearchParams(location.search).get('service');
+  const hit = [...form.elements.service].find(r => r.value === want);
+  if (hit) hit.checked = true;
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = [...sets[at].querySelectorAll('input')].find(i => !i.checkValidity());
+    if (bad) return bad.reportValidity();
+    if (at < sets.length - 1) return show(at + 1, true);
+    const f = new FormData(form), [y, m, d] = f.get('day').split('-').map(Number);
+    const rows = {Vehicle:[f.get('year'), f.get('make')].filter(Boolean).join(' '), 'Number plate':f.get('rego'),
+      Service:form.querySelector('[name=service]:checked').parentElement.textContent.trim(), Notes:f.get('notes'),
+      Day:new Date(y, m - 1, d).toLocaleDateString('en-AU', {weekday:'long', day:'numeric', month:'long'}) + ', ' + f.get('time').toLowerCase(),
+      Name:f.get('name'), Mobile:f.get('phone')};
+    $('sum').replaceChildren(...Object.entries(rows).filter(r => r[1]).map(([k, v]) => {
+      const row = document.createElement('div');
+      row.append(Object.assign(document.createElement('dt'), {textContent:k}), Object.assign(document.createElement('dd'), {textContent:v}));
+      return row;
+    }));
+    form.hidden = $('steps').hidden = true; $('done').hidden = false; $('done').querySelector('h2').focus();
+  });
+  $('back').onclick = () => show(at - 1, true);
+  $('edit').onclick = () => { form.hidden = $('steps').hidden = false; $('done').hidden = true; show(0, true); };
+  show(0);
+}
+</script>
+</body>
+</html>
